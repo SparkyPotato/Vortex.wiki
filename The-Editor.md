@@ -5,3 +5,5 @@ Add entities in the world sidebar, and add components to them in the properties 
 Move and rotate entities in the viewport by pressing W with the viewport selected (don't hold the right mouse button!) to bring the translation gizmo. Press E to bring up the rotation gizmo.
 
 Also stare in awe at the ~5000 FPS you're getting (if you build in Release mode) in the profiler, and pause it to see what took the most time.
+
+With the log window selected, you can press tilde (`) to bring up a console. Type 'help' to get help for what all you can do in it.
