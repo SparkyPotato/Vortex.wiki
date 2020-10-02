@@ -2,6 +2,6 @@ Move the editor camera around by holding right-click with the mouse positioned i
 
 Add entities in the world sidebar, and add components to them in the properties sidebar. Load in textures using the asset manager, and then assign them to a sprite component in the properties tab, of course.
 
-Move and rotate entities in the viewport by pressing W with the viewport selected (don't hold the right mouse button!) to bring the translation gizmo. Press R to bring up the rotation gizmo.
+Move and rotate entities in the viewport by pressing W with the viewport selected (don't hold the right mouse button!) to bring the translation gizmo. Press E to bring up the rotation gizmo.
 
 Also stare in awe at the ~5000 FPS you're getting (if you build in Release mode) in the profiler, and pause it to see what took the most time.
